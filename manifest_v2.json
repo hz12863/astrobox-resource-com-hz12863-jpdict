@@ -5,10 +5,10 @@
     "name": "日语词典",
     "description": "小米手环上的离线日汉词典。\n\n收录 22522 条词条，覆盖 N5 到 N1 常用词；支持汉字、假名、罗马字与中文释义四种查法，内置罗马字转假名的日语输入法。\n\n读音按新标日的方式在假名上方标出音调横线，一眼看出高音拍；常用词附日中对照例句；支持收藏、最近查词、按五十音索引浏览与逐条翻页。\n\n完全离线，所有数据打包在应用内，不联网也能查，不收集任何数据。\n\n词库自建；音调来自 Kanjium 与日语维基词典（CC BY-SA）；例句来自 Tatoeba（CC BY 2.0 FR）；输入法组件由 NEORUAA 提供。",
     "preview": [
-      "preview/prew1.png",
-      "preview/prew2.png",
-      "preview/prew3.png",
-      "preview/prew4.png"
+      "prew1.png",
+      "prew2.png",
+      "prew3.png",
+      "prew4.png"
     ],
     "icon": "icon.png",
     "cover": "cover.jpg",
