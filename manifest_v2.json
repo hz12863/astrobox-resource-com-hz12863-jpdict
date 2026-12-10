@@ -22,14 +22,14 @@
   "links": [],
   "downloads": {
     "xmb10": {
-      "version": "1.4.4",
-      "file_name": "downloads/com.hz12863.jpdict.release.1.4.4.rpk",
-      "versionCode": 31
+      "version": "1.4.5",
+      "file_name": "downloads/com.hz12863.jpdict.release.1.4.5.rpk",
+      "versionCode": 32
     },
     "xmb10nfc": {
-      "version": "1.4.4",
-      "file_name": "downloads/com.hz12863.jpdict.release.1.4.4.rpk",
-      "versionCode": 31
+      "version": "1.4.5",
+      "file_name": "downloads/com.hz12863.jpdict.release.1.4.5.rpk",
+      "versionCode": 32
     }
   },
   "ext": {}
